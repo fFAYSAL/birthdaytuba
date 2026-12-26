@@ -1,0 +1,1295 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#170c29">
+<title>A Magical Day For Tuba ✨</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --pink:#ff9dc8;
+  --rose:#f5b4d0;
+  --purple:#c7a3ff;
+  --white:#fff7fc;
+  --muted:#d5c1dc;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body {
+  min-height:100vh;
+  overflow-x:hidden;
+  color:var(--white);
+  font-family:'Poppins',sans-serif;
+  background:
+    radial-gradient(ellipse at 50% 0%,#59305e 0%,transparent 55%),
+    radial-gradient(ellipse at 0% 80%,#442347 0%,transparent 45%),
+    linear-gradient(145deg,#10091c,#21122e 55%,#100a1b);
+}
+
+button {font-family:inherit;cursor:pointer;}
+
+button:focus-visible {
+  outline:2px solid white;
+  outline-offset:4px;
+}
+
+/* MAGICAL BACKGROUND */
+
+#sky {
+  position:fixed;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  overflow:hidden;
+}
+
+.star {
+  position:absolute;
+  width:3px;
+  height:3px;
+  border-radius:50%;
+  background:#fff;
+  box-shadow:0 0 10px 3px #ffc5e6;
+  animation:twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+  from {opacity:.2;transform:scale(.7);}
+  to {opacity:1;transform:scale(1.7);}
+}
+
+/* FLOWERS AND PETALS */
+
+.floating {
+  position:absolute;
+  top:-50px;
+  pointer-events:none;
+  animation:fall linear forwards;
+  filter:drop-shadow(0 0 7px #ffb4d5);
+}
+
+@keyframes fall {
+  0% {transform:translate3d(0,-5vh,0) rotate(0deg);opacity:0;}
+  12% {opacity:.9;}
+  50% {transform:translate3d(35px,50vh,0) rotate(180deg);}
+  100% {transform:translate3d(-30px,110vh,0) rotate(420deg);opacity:0;}
+}
+
+.glow-orb {
+  position:fixed;
+  width:220px;
+  height:220px;
+  border-radius:50%;
+  background:#d67acb15;
+  filter:blur(70px);
+  pointer-events:none;
+  z-index:0;
+}
+
+.orb1 {top:15%;left:-100px;}
+.orb2 {bottom:10%;right:-100px;}
+
+/* MAIN */
+
+.container {
+  width:100%;
+  max-width:520px;
+  min-height:100vh;
+  margin:auto;
+  padding:25px 21px 30px;
+  position:relative;
+  z-index:2;
+}
+
+.topbar {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:42px;
+}
+
+.brand {
+  font-size:10px;
+  letter-spacing:2px;
+  color:#f6b6d6;
+}
+
+.music-btn {
+  background:#ffffff12;
+  border:1px solid #ffffff30;
+  border-radius:30px;
+  padding:8px 13px;
+  color:#ffe1ef;
+  font-size:11px;
+}
+
+.tag {
+  display:inline-block;
+  border:1px solid #ffffff35;
+  background:#ffffff0c;
+  border-radius:40px;
+  padding:9px 17px;
+  font-size:10px;
+  letter-spacing:2px;
+  color:#ffc3df;
+  margin-bottom:24px;
+  box-shadow:0 0 20px #ffadd21a;
+}
+
+h1 {
+  font-size:clamp(30px,8vw,43px);
+  line-height:1.4;
+  font-weight:600;
+}
+
+.gradient {
+  background:linear-gradient(100deg,#ffd0e3,#d8b7ff,#ffacd0);
+  background-size:200% auto;
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+  animation:gradient 5s linear infinite;
+}
+
+@keyframes gradient {
+  to {background-position:200% center;}
+}
+
+.script {
+  font-family:'Great Vibes',cursive;
+  color:#ffb6d6;
+  font-size:70px;
+  line-height:1.3;
+  text-shadow:0 0 25px #ff93c550;
+}
+
+.subtitle {
+  font-family:'Hind Siliguri',sans-serif;
+  font-size:15px;
+  color:var(--muted);
+  line-height:2;
+  margin:20px 0 27px;
+}
+
+.page {
+  text-align:center;
+  animation:pageIn .75s ease both;
+}
+
+@keyframes pageIn {
+  from {opacity:0;transform:translateY(25px) scale(.98);}
+  to {opacity:1;transform:translateY(0) scale(1);}
+}
+
+[hidden] {display:none!important;}
+
+/* GIFT BOX */
+
+.gift-area {
+  height:220px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+  margin:10px 0 20px;
+}
+
+.gift-glow {
+  position:absolute;
+  width:175px;
+  height:175px;
+  border-radius:50%;
+  background:#ff91c945;
+  filter:blur(40px);
+  animation:pulse 2s infinite alternate;
+}
+
+@keyframes pulse {
+  to {transform:scale(1.3);opacity:.6;}
+}
+
+.gift {
+  font-size:115px;
+  position:relative;
+  cursor:pointer;
+  filter:drop-shadow(0 12px 22px #ff8fca80);
+  animation:giftBounce 2s infinite;
+  transition:.5s;
+}
+
+@keyframes giftBounce {
+  0%,100% {transform:translateY(0) rotate(-5deg);}
+  50% {transform:translateY(-17px) rotate(5deg);}
+}
+
+.gift.opening {
+  animation:giftOpen .8s ease forwards;
+}
+
+@keyframes giftOpen {
+  50% {transform:scale(1.5) rotate(20deg);}
+  100% {transform:scale(.1) rotate(90deg);opacity:0;}
+}
+
+/* BUTTONS */
+
+.primary {
+  border:0;
+  padding:15px 28px;
+  border-radius:40px;
+  color:#30132e;
+  font-weight:700;
+  font-size:13px;
+  background:linear-gradient(110deg,#ffc0db,#d2afff);
+  box-shadow:0 8px 30px #ff8fca45,0 0 20px #c8a3ff20;
+  transition:.3s;
+}
+
+.primary:active {transform:scale(.94);}
+
+.secondary {
+  border:1px solid #ffffff35;
+  padding:13px 21px;
+  border-radius:40px;
+  color:#f8cce0;
+  background:#ffffff0d;
+  font-size:12px;
+}
+
+.button-row {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:25px;
+}
+
+.hint {
+  font-size:11px;
+  color:#bba5c6;
+  margin-top:18px;
+}
+
+/* CAKE */
+
+.cake {
+  font-size:95px;
+  margin:20px;
+  display:inline-block;
+  filter:drop-shadow(0 5px 20px #ff9ecb70);
+  animation:cakeDance 2s infinite;
+}
+
+@keyframes cakeDance {
+  0%,100% {transform:translateY(0) rotate(-3deg);}
+  50% {transform:translateY(-10px) rotate(3deg);}
+}
+
+/* GLASS CARDS */
+
+.card {
+  background:linear-gradient(145deg,#ffffff17,#ffffff07);
+  border:1px solid #ffffff28;
+  border-radius:25px;
+  padding:25px 21px;
+  margin-top:22px;
+  box-shadow:0 15px 50px #00000025,inset 0 1px 0 #ffffff13;
+  backdrop-filter:blur(14px);
+}
+
+.card p {
+  font-family:'Hind Siliguri',sans-serif;
+  font-size:15px;
+  color:#f0dfeb;
+  line-height:2.1;
+}
+
+.divider {
+  width:70px;
+  height:2px;
+  background:linear-gradient(90deg,#ff9ecb,#c8a5ff);
+  margin:27px auto;
+  border-radius:20px;
+  box-shadow:0 0 10px #ff9ecb;
+}
+
+.small {
+  font-size:10px;
+  letter-spacing:2px;
+  color:#ffc0dc;
+  margin-bottom:15px;
+}
+
+.envelope {
+  font-size:85px;
+  margin:18px;
+  display:inline-block;
+  cursor:pointer;
+  filter:drop-shadow(0 8px 20px #ffa6d650);
+  animation:envelopeMove 2s infinite;
+}
+
+@keyframes envelopeMove {
+  0%,100% {transform:translateY(0) rotate(-3deg);}
+  50% {transform:translateY(-12px) rotate(3deg);}
+}
+
+/* LETTER */
+
+.letter {
+  text-align:left;
+  font-family:'Hind Siliguri',sans-serif;
+  font-size:15px;
+  line-height:2.15;
+  color:#f6e9f1;
+  white-space:pre-line;
+  overflow-wrap:anywhere;
+  min-height:280px;
+}
+
+.signature {
+  font-family:'Great Vibes',cursive;
+  font-size:38px;
+  color:#ffb6d6;
+  text-align:right;
+  margin-top:25px;
+}
+
+/* WISH CARDS */
+
+.wish {
+  text-align:left;
+  padding:20px;
+  margin-top:15px;
+  border-radius:21px;
+  border:1px solid #ffffff24;
+  background:linear-gradient(120deg,#ffffff12,#ffffff05);
+  transition:transform .3s,background .3s;
+  animation:pageIn .8s both;
+}
+
+.wish:active {transform:scale(.97);}
+
+.wish-icon {
+  font-size:30px;
+  display:inline-block;
+  animation:iconFloat 3s infinite ease-in-out;
+}
+
+@keyframes iconFloat {
+  50% {transform:translateY(-7px) rotate(8deg);}
+}
+
+.wish h3 {
+  color:#ffc0db;
+  font-size:15px;
+  margin:8px 0;
+}
+
+.wish p {
+  font-family:'Hind Siliguri',sans-serif;
+  color:#dfcedf;
+  font-size:13px;
+  line-height:1.9;
+}
+
+/* END */
+
+.final-heart {
+  font-size:55px;
+  margin:25px;
+  animation:heartbeat 1s infinite;
+}
+
+@keyframes heartbeat {
+  50% {transform:scale(1.25);}
+}
+
+.footer {
+  margin-top:45px;
+  text-align:center;
+  font-size:10px;
+  line-height:2;
+  letter-spacing:1px;
+  color:#aa95b8;
+}
+
+/* NAVIGATION */
+
+.navigation {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  margin-top:42px;
+  padding-top:18px;
+  border-top:1px solid #ffffff20;
+}
+
+.nav-btn {
+  background:#ffffff0c;
+  border:1px solid #ffffff30;
+  color:#f8c6df;
+  border-radius:30px;
+  padding:10px 17px;
+  font-size:11px;
+}
+
+.nav-btn:disabled {
+  opacity:.25;
+  cursor:not-allowed;
+}
+
+.indicator {
+  color:#cbb6d4;
+  font-size:10px;
+  letter-spacing:2px;
+}
+
+.progress {
+  height:3px;
+  background:#ffffff18;
+  margin-top:13px;
+  border-radius:20px;
+  overflow:hidden;
+}
+
+.progress-fill {
+  height:100%;
+  width:20%;
+  background:linear-gradient(90deg,#ff9ecb,#c9a4ff);
+  box-shadow:0 0 10px #ff9ecb;
+  transition:width .5s;
+}
+
+/* CONFETTI */
+
+#confetti {
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  z-index:5;
+  pointer-events:none;
+}
+
+@media(max-width:380px) {
+  .container {padding:22px 16px;}
+  .script {font-size:59px;}
+  .gift {font-size:100px;}
+  .card {padding:21px 16px;}
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation-duration:.01ms!important;
+    animation-iteration-count:1!important;
+    scroll-behavior:auto!important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div id="sky"></div>
+<div class="glow-orb orb1"></div>
+<div class="glow-orb orb2"></div>
+<canvas id="confetti"></canvas>
+
+<main class="container">
+
+<header class="topbar">
+  <div class="brand">✦ MADE WITH THOUGHTS</div>
+  <button class="music-btn" id="musicBtn" onclick="toggleMusic()">
+    ♫ Music: Off
+  </button>
+</header>
+
+
+<!-- PAGE 1 -->
+
+<section class="page" id="page1">
+
+  <div class="tag">A MAGICAL SURPRISE ✨</div>
+
+  <h1>
+    Hey Tuba,<br>
+    <span class="gradient">A Little World For You</span>
+  </h1>
+
+  <p class="subtitle">
+    কিছু মুহূর্ত একটু বিশেষ হওয়ার দাবি রাখে।
+    <br>
+    আর কিছু শুভেচ্ছা একটু ভিন্নভাবে জানাতে ইচ্ছে করে।
+    <br><br>
+    আজ তোমার জন্য তেমনই ছোট্ট একটা আয়োজন।
+  </p>
+
+  <div class="gift-area">
+    <div class="gift-glow"></div>
+    <div class="gift" id="gift" onclick="openGift()">🎁</div>
+  </div>
+
+  <button class="primary" onclick="openGift()">
+    Unwrap Your Surprise ✨
+  </button>
+
+  <p class="hint">
+    Made with a little creativity & lots of good wishes 🌸
+  </p>
+
+</section>
+
+
+<!-- PAGE 2 -->
+
+<section class="page" id="page2" hidden>
+
+  <div class="tag">A DAY MADE FOR SMILES 🌷</div>
+
+  <div class="script">Happy Birthday</div>
+
+  <h1 class="gradient">Dear Tuba</h1>
+
+  <div class="cake">🎂</div>
+
+  <p class="subtitle">
+    A new chapter. A new adventure.
+    <br>
+    And a thousand beautiful possibilities.
+  </p>
+
+  <div class="card">
+    <p>
+      আজকের দিনটি তোমার জীবনে নিয়ে আসুক
+      এক আকাশ আনন্দ, অসংখ্য সুন্দর মুহূর্ত
+      আর অনেক নতুন সম্ভাবনা।
+
+      তোমার স্বপ্নগুলো পূর্ণতা পাক,
+      প্রতিটি সকাল শুরু হোক নতুন আশায়,
+      আর প্রতিটি সন্ধ্যা বয়ে আনুক প্রশান্তি।
+
+      নিজের মতো করে সুন্দর থেকো,
+      কারণ স্বকীয়তার সৌন্দর্য সবকিছুর চেয়ে আলাদা।
+    </p>
+  </div>
+
+  <div class="divider"></div>
+
+  <p class="small">A LITTLE SURPRISE IS WAITING</p>
+
+  <div class="envelope" onclick="goTo(2)">💌</div>
+
+  <button class="primary" onclick="goTo(2)">
+    Open Your Letter
+  </button>
+
+  <p class="hint">কিছু কথা আছে, শুধু তোমার জন্য...</p>
+
+</section>
+
+
+<!-- PAGE 3 -->
+
+<section class="page" id="page3" hidden>
+
+  <div class="tag">A LETTER FROM FAYSAL 💌</div>
+
+  <div class="script">Dear Tuba</div>
+
+  <div class="card">
+
+    <p class="small">A FEW WORDS FROM THE HEART</p>
+
+    <div class="letter" id="letterText"></div>
+
+    <div class="signature">Best Wishes! 🌷</div>
+
+  </div>
+
+  <div class="divider"></div>
+
+  <p class="subtitle">
+    "Some beautiful stories begin with nothing
+    more than a simple hello."
+  </p>
+
+  <button class="primary" onclick="goTo(3)">
+    More Little Wishes 🌸
+  </button>
+
+</section>
+
+
+<!-- PAGE 4 -->
+
+<section class="page" id="page4" hidden>
+
+  <div class="tag">WISHES FOR YOUR BEAUTIFUL JOURNEY ✨</div>
+
+  <div class="script">For Your Life</div>
+
+  <p class="subtitle">
+    আগামী দিনগুলোর জন্য রইল
+    চারটি আন্তরিক শুভকামনা।
+  </p>
+
+  <div class="wish">
+    <div class="wish-icon">🌻</div>
+    <h3>Happiness</h3>
+    <p>
+      তোমার প্রতিটি দিন হোক আনন্দে ভরা।
+      ছোট ছোট মুহূর্তগুলো হয়ে উঠুক
+      বড় কোনো হাসির কারণ।
+    </p>
+  </div>
+
+  <div class="wish">
+    <div class="wish-icon">🌟</div>
+    <h3>Success</h3>
+    <p>
+      তোমার পরিশ্রম একদিন সুন্দর ফল বয়ে আনুক।
+      স্বপ্নের পথে এগিয়ে যাওয়ার সাহস
+      সবসময় অটুট থাকুক।
+    </p>
+  </div>
+
+  <div class="wish">
+    <div class="wish-icon">🦋</div>
+    <h3>Peace</h3>
+    <p>
+      ব্যস্ততার মাঝেও নিজের জন্য সময় রেখো।
+      মনের শান্তি আর ভালো থাকার কারণ
+      যেন সবসময় খুঁজে পাও।
+    </p>
+  </div>
+
+  <div class="wish">
+    <div class="wish-icon">💜</div>
+    <h3>Beautiful Memories</h3>
+    <p>
+      এমন অনেক মুহূর্ত আসুক,
+      যেগুলো একদিন মনে করলে
+      অজান্তেই মুখে হাসি ফুটে উঠবে।
+    </p>
+  </div>
+
+  <div class="divider"></div>
+
+  <button class="primary" onclick="goTo(4)">
+    One Last Surprise ❤️
+  </button>
+
+</section>
+
+
+<!-- PAGE 5 -->
+
+<section class="page" id="page5" hidden>
+
+  <div class="tag">A LITTLE SOMETHING TO REMEMBER 🌸</div>
+
+  <div class="script">Once Again...</div>
+
+  <h1 class="gradient">Happy Birthday, Tuba!</h1>
+
+  <div class="final-heart">💗</div>
+
+  <div class="card">
+
+    <p>
+      আমাদের পরিচয়টা একেবারেই নতুন।
+      তাই আজই অনেক কথা বলার প্রয়োজন নেই।
+
+      শুধু এটুকুই চাই,
+      এই ছোট্ট আয়োজনটি তোমার মুখে
+      একটুখানি হাসি এনে দিক।
+
+      ভালো থেকো, নিজের মতো থেকো,
+      আর তোমার সুন্দর স্বপ্নগুলোর পথে
+      আত্মবিশ্বাস নিয়ে এগিয়ে চলো।
+    </p>
+
+    <div class="divider"></div>
+
+    <p style="text-align:center;">
+      "May life surprise you with beautiful
+      moments you never saw coming."
+    </p>
+
+  </div>
+
+  <p class="subtitle">
+    With warm wishes & a little thoughtfulness,
+  </p>
+
+  <div class="script" style="font-size:75px;">
+    Faysal
+  </div>
+
+  <p class="hint">
+    A new acquaintance, with sincere wishes. ❤️
+  </p>
+
+  <button class="secondary" onclick="goTo(0)">
+    ↺ Experience Again
+  </button>
+
+</section>
+
+
+<!-- NAVIGATION -->
+
+<div class="navigation">
+
+  <button class="nav-btn" id="backBtn" onclick="goBack()">
+    ← Back
+  </button>
+
+  <span class="indicator" id="indicator">01 / 05</span>
+
+  <button class="nav-btn" id="nextBtn" onclick="goNext()">
+    Next →
+  </button>
+
+</div>
+
+<div class="progress">
+  <div class="progress-fill" id="progressFill"></div>
+</div>
+
+<footer class="footer">
+  ✦ THOUGHTFULLY CREATED ✦
+  <br>
+  A LITTLE MAGICAL WORLD FOR TUBA
+  <br>
+  FROM FAYSAL WITH GOOD WISHES ❤️
+</footer>
+
+</main>
+
+
+<script>
+
+// ======================================
+// PERSONAL LETTER
+// ======================================
+
+const letterMessage = `প্রিয় তুবা,
+
+পরিচয়ের গল্পটা আজকের, তাই তোমাকে নিয়ে খুব বেশি কিছু বলার সুযোগ কিংবা অধিকার কোনোটাই এখনো তৈরি হয়নি। তবুও তোমার জন্মদিনে একটুখানি ব্যতিক্রমী শুভেচ্ছা জানানোর ইচ্ছেটা হলো।
+
+জন্মদিন মানে শুধু বয়সের সঙ্গে একটি সংখ্যা যোগ হওয়া নয়; বরং জীবনের নতুন একটি অধ্যায়ের শুরু। সেই অধ্যায়টি তোমার জন্য আনন্দ, প্রাপ্তি, আত্মবিশ্বাস আর অসংখ্য সুন্দর মুহূর্তে পরিপূর্ণ হোক।
+
+তোমার স্বপ্নগুলো যেন কেবল স্বপ্ন হয়েই না থাকে, বাস্তবতার সুন্দর কোনো গল্প হয়ে ওঠে। জীবনের ব্যস্ততা, অনিশ্চয়তা কিংবা কঠিন সময়ের মাঝেও নিজের হাসি আর স্বকীয়তাটুকু ধরে রেখো।
+
+
+
+শুভ জন্মদিন, তুবা। 🌷`;
+
+
+// ======================================
+// STAR SKY
+// ======================================
+
+const sky = document.getElementById("sky");
+
+for(let i=0;i<65;i++){
+
+  const star=document.createElement("div");
+
+  star.className="star";
+
+  star.style.left=Math.random()*100+"%";
+  star.style.top=Math.random()*100+"%";
+  star.style.animationDelay=Math.random()*3+"s";
+  star.style.animationDuration=(1+Math.random()*3)+"s";
+
+  sky.appendChild(star);
+
+}
+
+
+// ======================================
+// FLOWER RAIN
+// ======================================
+
+const flowers=["🌸","🌷","🌺","🌼","💮","🩷","💕","✨"];
+
+function createPetal(){
+
+  const petal=document.createElement("div");
+
+  petal.className="floating";
+
+  petal.textContent=flowers[
+    Math.floor(Math.random()*flowers.length)
+  ];
+
+  petal.style.left=Math.random()*100+"vw";
+
+  petal.style.fontSize=(13+Math.random()*19)+"px";
+
+  petal.style.animationDuration=(8+Math.random()*9)+"s";
+
+  sky.appendChild(petal);
+
+  setTimeout(()=>petal.remove(),18000);
+
+}
+
+setInterval(createPetal,450);
+
+
+// ======================================
+// FLOWER BURST
+// ======================================
+
+function flowerBurst(){
+
+  const symbols=["🌸","🌷","🌺","💖","✨","🌼","💕"];
+
+  for(let i=0;i<32;i++){
+
+    const item=document.createElement("div");
+
+    item.textContent=symbols[
+      Math.floor(Math.random()*symbols.length)
+    ];
+
+    item.style.position="fixed";
+    item.style.left=(10+Math.random()*80)+"vw";
+    item.style.top=(15+Math.random()*70)+"vh";
+    item.style.fontSize=(17+Math.random()*20)+"px";
+    item.style.pointerEvents="none";
+    item.style.zIndex="8";
+
+    document.body.appendChild(item);
+
+    item.animate([
+      {
+        opacity:0,
+        transform:"scale(.2) translateY(20px) rotate(0deg)"
+      },
+      {
+        opacity:1,
+        transform:"scale(1.3) translateY(-40px) rotate(180deg)"
+      },
+      {
+        opacity:0,
+        transform:"scale(.5) translateY(-100px) rotate(300deg)"
+      }
+    ],{
+      duration:1800+Math.random()*1000,
+      easing:"ease-out"
+    });
+
+    setTimeout(()=>item.remove(),3000);
+
+  }
+
+}
+
+
+// ======================================
+// PAGE NAVIGATION
+// ======================================
+
+const totalPages=5;
+
+let currentPage=0;
+
+const visited=new Set([0]);
+
+function renderPage(page){
+
+  currentPage=page;
+
+  for(let i=0;i<totalPages;i++){
+
+    const element=document.getElementById("page"+(i+1));
+
+    element.hidden=i!==page;
+
+    if(i===page){
+
+      element.classList.remove("page");
+
+      void element.offsetWidth;
+
+      element.classList.add("page");
+
+    }
+
+  }
+
+  document.getElementById("indicator").textContent=
+    String(page+1).padStart(2,"0")+
+    " / "+
+    String(totalPages).padStart(2,"0");
+
+  document.getElementById("progressFill").style.width=
+    ((page+1)/totalPages*100)+"%";
+
+  document.getElementById("backBtn").disabled=page===0;
+
+  document.getElementById("nextBtn").disabled=
+    page===totalPages-1;
+
+  document.getElementById("nextBtn").textContent=
+    page===totalPages-1?"Finished ✓":"Next →";
+
+  if(!visited.has(page)){
+
+    visited.add(page);
+
+    flowerBurst();
+
+    if(page===1||page===4){
+      confettiBurst();
+    }
+
+  }
+
+  if(page===2){
+    startLetter();
+  }
+
+  window.scrollTo({top:0,behavior:"smooth"});
+
+}
+
+
+function goTo(page){
+
+  if(page<0||page>=totalPages||page===currentPage)return;
+
+  history.pushState(
+    {page:page},
+    "",
+    "#page"+(page+1)
+  );
+
+  renderPage(page);
+
+}
+
+
+function goBack(){
+
+  if(currentPage>0){
+    history.back();
+  }
+
+}
+
+
+function goNext(){
+
+  if(currentPage<totalPages-1){
+    goTo(currentPage+1);
+  }
+
+}
+
+
+window.addEventListener("popstate",event=>{
+
+  let page=0;
+
+  if(event.state&&Number.isInteger(event.state.page)){
+
+    page=event.state.page;
+
+  }else{
+
+    const match=location.hash.match(/^#page([1-5])$/);
+
+    if(match)page=Number(match[1])-1;
+
+  }
+
+  renderPage(page);
+
+});
+
+
+// ======================================
+// GIFT OPENING
+// ======================================
+
+function openGift(){
+
+  const gift=document.getElementById("gift");
+
+  if(gift.classList.contains("opening"))return;
+
+  gift.classList.add("opening");
+
+  flowerBurst();
+  confettiBurst();
+
+  setTimeout(()=>{
+    goTo(1);
+  },650);
+
+}
+
+
+// ======================================
+// LETTER TYPING
+// ======================================
+
+let letterStarted=false;
+let typingTimer;
+
+function startLetter(){
+
+  if(letterStarted)return;
+
+  letterStarted=true;
+
+  const target=document.getElementById("letterText");
+
+  target.textContent="";
+
+  let index=0;
+
+  function type(){
+
+    if(index<letterMessage.length){
+
+      target.textContent+=letterMessage.charAt(index);
+
+      index++;
+
+      typingTimer=setTimeout(type,27);
+
+    }
+
+  }
+
+  type();
+
+}
+
+
+// ======================================
+// CONFETTI ENGINE
+// ======================================
+
+const canvas=document.getElementById("confetti");
+const ctx=canvas.getContext("2d");
+
+let pieces=[];
+let frame=null;
+
+function resizeCanvas(){
+
+  const ratio=Math.min(window.devicePixelRatio||1,2);
+
+  canvas.width=innerWidth*ratio;
+  canvas.height=innerHeight*ratio;
+
+  canvas.style.width=innerWidth+"px";
+  canvas.style.height=innerHeight+"px";
+
+  ctx.setTransform(ratio,0,0,ratio,0,0);
+
+}
+
+window.addEventListener("resize",resizeCanvas);
+resizeCanvas();
+
+function confettiBurst(){
+
+  const colors=[
+    "#ff9ecb",
+    "#d2afff",
+    "#fff1ae",
+    "#ffffff",
+    "#ffb9db"
+  ];
+
+  for(let i=0;i<130;i++){
+
+    pieces.push({
+
+      x:Math.random()*innerWidth,
+      y:-20-Math.random()*innerHeight*.4,
+
+      size:Math.random()*7+3,
+      speed:Math.random()*4+2,
+
+      angle:Math.random()*6,
+      rotation:Math.random()*.15,
+
+      color:colors[Math.floor(Math.random()*colors.length)]
+
+    });
+
+  }
+
+  if(!frame)animateConfetti();
+
+}
+
+function animateConfetti(){
+
+  ctx.clearRect(0,0,innerWidth,innerHeight);
+
+  pieces.forEach(p=>{
+
+    ctx.save();
+
+    ctx.translate(p.x,p.y);
+    ctx.rotate(p.angle);
+
+    ctx.fillStyle=p.color;
+
+    ctx.fillRect(-p.size/2,-p.size/2,p.size,p.size);
+
+    ctx.restore();
+
+    p.y+=p.speed;
+    p.x+=Math.sin(p.angle)*1.5;
+    p.angle+=p.rotation;
+
+  });
+
+  pieces=pieces.filter(p=>p.y<innerHeight+30);
+
+  if(pieces.length){
+
+    frame=requestAnimationFrame(animateConfetti);
+
+  }else{
+
+    frame=null;
+
+    ctx.clearRect(0,0,innerWidth,innerHeight);
+
+  }
+
+}
+
+
+// ======================================
+// OPTIONAL GENERATED BACKGROUND MUSIC
+// ======================================
+
+let audioContext=null;
+let musicPlaying=false;
+let musicTimer=null;
+let noteIndex=0;
+
+const melody=[261.63,329.63,392,329.63,293.66,349.23,440,349.23];
+
+function playNote(){
+
+  if(!audioContext||!musicPlaying)return;
+
+  const oscillator=audioContext.createOscillator();
+
+  const gain=audioContext.createGain();
+
+  oscillator.type="sine";
+
+  oscillator.frequency.value=melody[noteIndex%melody.length];
+
+  gain.gain.setValueAtTime(.0001,audioContext.currentTime);
+
+  gain.gain.exponentialRampToValueAtTime(.025,audioContext.currentTime+.12);
+
+  gain.gain.exponentialRampToValueAtTime(.0001,audioContext.currentTime+.8);
+
+  oscillator.connect(gain);
+
+  gain.connect(audioContext.destination);
+
+  oscillator.start();
+
+  oscillator.stop(audioContext.currentTime+.85);
+
+  noteIndex++;
+
+}
+
+async function toggleMusic(){
+
+  try{
+
+    if(!audioContext){
+
+      const AudioClass=window.AudioContext||window.webkitAudioContext;
+
+      if(!AudioClass){
+        document.getElementById("musicBtn").textContent="Music unavailable";
+        return;
+      }
+
+      audioContext=new AudioClass();
+
+    }
+
+    if(audioContext.state==="suspended"){
+      await audioContext.resume();
+    }
+
+    musicPlaying=!musicPlaying;
+
+    if(musicPlaying){
+
+      playNote();
+
+      musicTimer=setInterval(playNote,850);
+
+      document.getElementById("musicBtn").textContent="♫ Music: On";
+
+    }else{
+
+      clearInterval(musicTimer);
+
+      document.getElementById("musicBtn").textContent="♫ Music: Off";
+
+    }
+
+  }catch(error){
+
+    musicPlaying=false;
+
+    document.getElementById("musicBtn").textContent="♫ Music: Off";
+
+  }
+
+}
+
+
+// ======================================
+// INITIALIZE
+// ======================================
+
+history.replaceState(
+  {page:0},
+  "",
+  location.pathname+location.search
+);
+
+renderPage(0);
+
+</script>
+
+</body>
+</html>
